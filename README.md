@@ -1,2 +1,0 @@
-# Shlepa-Jumper-horizontal
-Bro.
